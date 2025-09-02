@@ -1,0 +1,118 @@
+/* Downloads Section */
+.downloads-section {
+  padding: 5rem 2rem;
+  text-align: center;
+  background-color: #f9fafb;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Downloads Section */
+html.dark .downloads-section {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.downloads-section .section-main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+html.dark .downloads-section .section-main-title {
+  color: #f9fafb;
+}
+
+.downloads-section .section-main-title span {
+  color: #10b981; /* mantém verde */
+}
+
+.downloads-section .section-description {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+}
+
+html.dark .downloads-section .section-description {
+  color: #d1d5db; /* cinza claro para dark mode */
+}
+
+.downloads-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.download-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  width: 140px;
+  text-decoration: none;
+  color: #111827;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+html.dark .download-card {
+  background-color: #1f2937;
+  color: #f9fafb;
+  box-shadow: 0 4px 6px rgba(255,255,255,0.05);
+}
+
+.download-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.15);
+}
+
+html.dark .download-card:hover {
+  box-shadow: 0 10px 15px rgba(255,255,255,0.08);
+}
+
+.download-card img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 1rem;
+}
+
+.download-card span {
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .downloads-grid {
+    gap: 1rem;
+  }
+
+  .download-card {
+    width: 120px;
+    padding: 1.5rem 1rem;
+  }
+
+  .downloads-section .section-main-title {
+    font-size: 1.75rem;
+  }
+
+  .downloads-section .section-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .downloads-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .download-card {
+    width: 100px;
+    padding: 1rem;
+  }
+}

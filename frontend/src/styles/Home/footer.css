@@ -1,0 +1,146 @@
+.footer-complex {
+  background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+  color: #f9fafb;
+  font-family: 'Inter', sans-serif;
+  padding: 4rem 2rem 2rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode: já é o padrão, mas mantendo consistência */
+html.dark .footer-complex {
+  background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+  color: #f9fafb;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+}
+
+.footer-logo-section h2 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.footer-logo-section p {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.footer-links-section {
+  display: flex;
+  gap: 3rem;
+}
+
+.footer-link-group h4 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-link-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-link-group ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-link-group ul li a {
+  color: #f9fafb;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link-group ul li a:hover {
+  color: #10b981;
+}
+
+/* Newsletter */
+.footer-newsletter {
+  max-width: 250px;
+}
+
+.newsletter-form {
+  display: flex;
+  margin-top: 0.5rem;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 0.375rem 0 0 0.375rem;
+  border: none;
+  outline: none;
+  background-color: #374151;
+  color: #f9fafb;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+html.dark .newsletter-form input {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+.newsletter-form button {
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 0 0.375rem 0.375rem 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #059669;
+}
+
+/* Socials */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.footer-socials a {
+  color: #f9fafb;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #10b981;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+  border-top: 1px solid #374151;
+  padding-top: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links-section {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .footer-newsletter {
+    margin-top: 2rem;
+  }
+}

@@ -1,0 +1,19 @@
+/* hero */
+
+@import url(./hero.css);
+
+/* globals */
+
+@import url(./globals.css);
+
+/* plans */
+
+@import url(./plans.css);
+
+/* comparision table */
+
+@import url(./comparisiontable.css);
+
+/* testimonials */
+
+@import url(./Testimonials.css);

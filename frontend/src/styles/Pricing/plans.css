@@ -1,0 +1,226 @@
+/* Container geral */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Toggle de planos */
+.plans-toggle {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.toggle-container {
+  display: flex;
+  background-color: var(--gray-light);
+  border-radius: 50px;
+  padding: 0.5rem;
+  position: relative;
+}
+
+.toggle-option {
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  z-index: 1;
+  font-weight: 500;
+  border-radius: 50px;
+  transition: color 0.3s;
+}
+
+.toggle-option.active {
+  color: var(--white);
+}
+
+.toggle-slider {
+  position: absolute;
+  height: calc(100% - 1rem);
+  width: calc(50% - 0.5rem);
+  background-color: var(--primary);
+  border-radius: 50px;
+  transition: transform 0.3s ease;
+  top: 0.5rem;
+  left: 0.5rem;
+}
+
+.yearly.active ~ .toggle-slider {
+  transform: translateX(100%);
+}
+
+/* Cards de planos */
+.plans-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.plan-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 1rem;
+  right: -2rem;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 0.25rem 2rem;
+  transform: rotate(45deg);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark);
+}
+
+.plan-description {
+  color: var(--gray-dark);
+  margin-bottom: 1.5rem;
+  min-height: 3rem;
+}
+
+.plan-price {
+  margin-bottom: 1.5rem;
+}
+
+.price-amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.price-interval {
+  color: var(--gray-dark);
+  margin-bottom: 0.5rem;
+}
+
+.savings-badge {
+  display: inline-block;
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.plan-features {
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.feature-icon {
+  color: var(--primary);
+  margin-right: 0.5rem;
+  min-width: 20px;
+}
+
+.plan-button {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: auto;
+}
+
+.plan-button:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Escondendo elementos anuais inicialmente */
+.hidden {
+  display: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .plans-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dark mode */
+html.dark .toggle-container {
+  background-color: #374151; /* cinza escuro */
+}
+
+html.dark .toggle-option {
+  color: #d1d5db;
+}
+
+html.dark .toggle-option.active {
+  color: #ffffff;
+}
+
+html.dark .toggle-slider {
+  background-color: #10b981;
+}
+
+html.dark .plan-card {
+  background-color: #1f2937;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+html.dark .plan-name {
+  color: #10b981;
+}
+
+html.dark .plan-description,
+html.dark .price-interval {
+  color: #d1d5db;
+}
+
+html.dark .price-amount {
+  color: #f9fafb;
+}
+
+html.dark .savings-badge {
+  background-color: #047857;
+  color: #f9fafb;
+}
+
+html.dark .feature-icon {
+  color: #10b981;
+}
+
+html.dark .plan-button {
+  background-color: #10b981;
+  color: #111827;
+}
+
+html.dark .plan-button:hover {
+  background-color: #059669;
+}

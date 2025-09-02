@@ -1,0 +1,61 @@
+/* index.css - Importa todos os arquivos de estilos separados */
+
+/* Fonte Inter */
+@import url('https://rsms.me/inter/inter.css');
+
+/* Animação*/
+
+@import url('./animations.css');
+
+/* base */
+
+@import url('./base.css');
+
+/* features */
+
+@import url('./features.css');
+
+/* footer */
+
+@import url('./footer.css');
+
+/* header */
+
+@import url('./header.css');
+
+/* hero */
+
+@import url('./hero.css');
+
+
+
+/* downloads */
+
+@import url('./downloads.css');
+
+/* section-common */
+
+@import url('./section-common.css');
+
+
+/* faq */
+
+@import url('./faq.css');
+
+
+/* contact */
+
+@import url('./contact.css');
+
+/* comparision */
+
+@import url('./comparision.css');
+
+
+
+/* roadmap */
+
+@import url('./roadmapsection.css')
+
+
+

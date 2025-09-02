@@ -1,0 +1,78 @@
+/* Testimonial Section */
+.testimonial-section {
+  background-color: #f0fdf4; /* claro padrão */
+  padding: 4rem 1rem;
+  margin: 4rem 0;
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode natural, estilo Hero */
+html.dark .testimonial-section {
+  background-color: #111827; /* escuro neutro */
+}
+
+.testimonials-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.testimonial {
+  background-color: #f9fafb; /* claro padrão para cards */
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-width: 300px;
+  text-align: left;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode */
+html.dark .testimonial {
+  background-color: #1f2937; /* card escuro */
+}
+
+.testimonial-text {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: #374151; /* texto padrão escuro */
+}
+
+html.dark .testimonial-text {
+  color: #d1d5db; /* cinza claro natural */
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+}
+
+.author-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #10b981; /* verde suave */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f9fafb; /* texto do avatar claro */
+  font-weight: bold;
+  margin-right: 0.75rem;
+}
+
+html.dark .author-avatar {
+  background-color: #047857; /* verde mais escuro, natural */
+  color: #f9fafb;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .testimonials-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

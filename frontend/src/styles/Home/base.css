@@ -1,0 +1,28 @@
+/* Importação da fonte Inter */
+@import url('https://rsms.me/inter/inter.css');
+
+html { font-family: 'Inter', sans-serif; }
+@supports (font-variation-settings: normal) {
+  html { font-family: 'Inter var', sans-serif; }
+}
+
+/* Base e Layout Principal */
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+.min-h-screen { min-height: 100vh; }
+.font-inter { font-family: 'Inter', sans-serif; }
+.antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+
+/* Dark mode */
+html.dark body {
+  background-color: #111827;
+  color: #f9fafb;
+}

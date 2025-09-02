@@ -1,0 +1,188 @@
+/* Header */
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1),
+              0 2px 4px -1px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  color: #111827; /* texto padrão */
+}
+
+/* Dark mode Header */
+html.dark .header {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+/* Container centralizado */
+.header-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo e nome */
+.header-brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none; /* remove underline do Link */
+  color: inherit; /* herda cor do header, funciona no dark mode */
+}
+
+.header-brand:hover {
+  text-decoration: none; /* garante que não aparece underline ao passar o mouse */
+}
+
+.header-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  color: #059669; /* mantemos verde para nuvem */
+  margin-right: 0.5rem;
+}
+
+.header-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Navegação */
+.header-nav {
+  display: none;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .header-nav {
+    display: flex;
+  }
+}
+
+.header-link {
+  color: #4b5563;
+  font-weight: 500;
+  text-decoration: none; /* remove linha azul dos links */
+  transition: color 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+
+.header-link:hover {
+  color: #059669;
+  text-decoration: none;
+}
+
+/* Botão padrão */
+.header-button {
+  padding: 0.625rem 1.5rem;
+  background-color: #059669;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.header-button:hover {
+  background-color: #ffffff;
+  color: #059669;
+  border-color: #059669;
+}
+
+.header-button:active {
+  transform: scale(0.97);
+}
+
+/* Dark mode Botão padrão */
+html.dark .header-button {
+  background-color: #10b981;
+  color: #111827;
+}
+
+html.dark .header-button:hover {
+  background-color: #111827;
+  color: #10b981;
+  border-color: #10b981;
+}
+
+/* Botão Dark/Light */
+.header-theme-toggle {
+  padding: 0.5rem 0.75rem;
+  background-color: #059669;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-theme-toggle:hover {
+  background-color: #ffffff;
+  color: #059669;
+  border-color: #059669;
+}
+
+.header-theme-toggle:active {
+  transform: scale(0.97);
+}
+
+/* Dark mode Botão Dark/Light */
+html.dark .header-theme-toggle {
+  background-color: #10b981;
+  color: #111827;
+}
+
+html.dark .header-theme-toggle:hover {
+  background-color: #111827;
+  color: #10b981;
+  border-color: #10b981;
+}
+
+/* Seletor de idioma */
+.header-language {
+  padding: 0.5rem 0.75rem;
+  border-radius: 9999px;
+  border: 2px solid #059669;
+  background-color: #ffffff;
+  color: #059669;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.header-language:hover {
+  background-color: #059669;
+  color: #ffffff;
+}
+
+.header-language:active {
+  transform: scale(0.97);
+}
+
+/* Dark mode Seletor de idioma */
+html.dark .header-language {
+  background-color: #1f2937;
+  color: #f9fafb;
+  border-color: #10b981;
+}
+
+html.dark .header-language:hover {
+  background-color: #10b981;
+  color: #111827;
+}
+
+/* Novo container para Dark/Light + Idioma */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* espaço de ~12px */
+}

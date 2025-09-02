@@ -1,0 +1,121 @@
+/* Comparison Section */
+.comparison-section {
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  padding: 5rem 1rem;
+  background: linear-gradient(to bottom right, #f9fafb, #f1f5f9);
+  color: #374151;
+  text-align: center;
+}
+
+/* Responsividade */
+@media (min-width: 640px) {
+  .comparison-section {
+    padding: 5rem 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .comparison-section {
+    padding: 5rem 2rem;
+  }
+}
+
+/* Título e descrição */
+.section-main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.section-description {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+/* Wrapper para scroll horizontal */
+.comparison-table-wrapper {
+  overflow-x: auto;
+  margin-top: 2rem;
+}
+
+/* Tabela comparativa */
+.comparison-table {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+/* Cabeçalho */
+.comparison-table th,
+.comparison-table td {
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.comparison-table th {
+  background-color: #e5e7eb;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Linhas da tabela */
+.comparison-table tbody tr:nth-child(even) td {
+  background-color: #f9fafb;
+}
+
+.comparison-table td {
+  background-color: #ffffff;
+  color: #374151;
+}
+
+/* Labels da primeira coluna */
+.feature-label {
+  font-weight: 600;
+  text-align: left;
+  background-color: #f9fafb;
+}
+
+/* Header das colunas com ícones */
+.plan-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.plan-header svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Dark Mode */
+html.dark .comparison-section {
+  background: linear-gradient(to bottom right, #111827, #1f2937);
+  color: #f9fafb;
+}
+
+html.dark .comparison-table th {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+html.dark .comparison-table td {
+  background-color: #1f2937;
+  color: #d1d5db;
+}
+
+html.dark .comparison-table tbody tr:nth-child(even) td {
+  background-color: #111827;
+}
+
+html.dark .feature-label {
+  background-color: #111827;
+  color: #f9fafb;
+}

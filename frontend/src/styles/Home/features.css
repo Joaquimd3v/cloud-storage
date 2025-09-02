@@ -1,0 +1,103 @@
+/* Features Section */
+.features-section {
+  padding: 4rem 2rem;
+  background-color: #f9fafb;
+  text-align: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Features Section */
+html.dark .features-section {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.section-main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+html.dark .section-main-title {
+  color: #f9fafb;
+}
+
+.section-description {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+}
+
+html.dark .section-description {
+  color: #d1d5db;
+}
+
+/* Grid de Features */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+/* Card de Feature */
+.feature-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, color 0.3s ease;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+html.dark .feature-card {
+  background-color: #1f2937;
+  color: #f9fafb;
+  box-shadow: 0 4px 6px rgba(255,255,255,0.05);
+}
+
+.feature-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 25px 40px -15px rgba(0,0,0,0.12), 0 15px 20px -10px rgba(0,0,0,0.1);
+}
+
+html.dark .feature-card:hover {
+  box-shadow: 0 25px 40px -15px rgba(255,255,255,0.1), 0 15px 20px -10px rgba(255,255,255,0.08);
+}
+
+/* Ícone da Feature */
+.feature-icon {
+  font-size: 2.5rem;
+  color: #10b981;
+  margin-bottom: 1rem;
+}
+
+/* Titulo da Feature */
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+html.dark .feature-title {
+  color: #f9fafb;
+}
+
+/* Descrição da Feature */
+.feature-description {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+html.dark .feature-description {
+  color: #d1d5db;
+}

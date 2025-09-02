@@ -1,0 +1,78 @@
+.roadmap-section {
+  padding: 60px 20px;
+  background-color: var(--bg-light, #f5f7fa);
+  color: var(--text-dark, #111827);
+}
+
+.roadmap-section .section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.roadmap-section .highlight {
+  color: var(--accent, #10b981);
+}
+
+.roadmap-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.roadmap-card {
+  background-color: var(--card-bg, #fff);
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.roadmap-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.roadmap-year {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--accent, #10b981);
+  margin-bottom: 12px;
+}
+
+.roadmap-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.roadmap-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted, #6b7280);
+}
+
+@media (max-width: 768px) {
+  .roadmap-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Dark Mode */
+html.dark .roadmap-section {
+  background-color: var(--bg-dark, #111827);
+  color: var(--text-light, #f9fafb);
+}
+
+html.dark .roadmap-card {
+  background-color: var(--card-bg-dark, #1f2937);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+html.dark .roadmap-desc {
+  color: var(--text-muted-dark, #9ca3af);
+}

@@ -1,0 +1,12 @@
+/* Section Common Styles - Dark Mode */
+html.dark .section-main-title {
+  color: #f9fafb; /* texto claro no dark mode */
+}
+
+html.dark .section-main-title .text-emerald-600 {
+  color: #10b981; /* verde vibrante no dark mode */
+}
+
+html.dark .section-description {
+  color: #d1d5db; /* cinza claro para contraste */
+}
